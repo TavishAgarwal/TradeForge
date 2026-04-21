@@ -1,0 +1,20 @@
+# Environments
+.env
+venv/
+env/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Logs
+*.log
+trading_bot.log
+
+# IDEs and OS
+.DS_Store
+.vscode/
+.idea/
