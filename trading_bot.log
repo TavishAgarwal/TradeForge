@@ -1,0 +1,44 @@
+2026-04-21 21:19:23 | INFO     | orders | Placing MARKET BUY order | symbol=BTCUSDT | qty=0.01
+2026-04-21 21:19:23 | DEBUG    | client | Placing order with parameters: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-04-21 21:19:24 | ERROR    | client | Binance API Exception | Code: 401 | Msg: Invalid API-key, IP, or permissions for action
+2026-04-21 21:19:24 | ERROR    | orders | Error placing MARKET order: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+Traceback (most recent call last):
+  File "/Users/tavishagarwal/Desktop/TradeForge/bot/orders.py", line 11, in place_market_order
+    response = client.place_order(symbol=symbol, side=side, type="MARKET", quantity=quantity)
+  File "/Users/tavishagarwal/Desktop/TradeForge/bot/client.py", line 27, in place_order
+    response = self.client.futures_create_order(**kwargs)
+  File "/Users/tavishagarwal/Desktop/TradeForge/venv/lib/python3.14/site-packages/binance/client.py", line 6504, in futures_create_order
+    return self._request_futures_api('post', 'order', True, data=params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/tavishagarwal/Desktop/TradeForge/venv/lib/python3.14/site-packages/binance/client.py", line 383, in _request_futures_api
+    return self._request(method, uri, signed, True, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/tavishagarwal/Desktop/TradeForge/venv/lib/python3.14/site-packages/binance/client.py", line 359, in _request
+    return self._handle_response(self.response)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/Users/tavishagarwal/Desktop/TradeForge/venv/lib/python3.14/site-packages/binance/client.py", line 368, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-04-21 21:19:24 | ERROR    | cli | Order failed from CLI: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-04-21 21:21:12 | INFO     | orders | Placing MARKET BUY order | symbol=BTCUSDT | qty=0.01
+2026-04-21 21:21:12 | DEBUG    | client | Placing order with parameters: {'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'quantity': 0.01}
+2026-04-21 21:21:12 | ERROR    | client | Binance API Exception | Code: 401 | Msg: Invalid API-key, IP, or permissions for action
+2026-04-21 21:21:12 | ERROR    | orders | Error placing MARKET order: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+Traceback (most recent call last):
+  File "/Users/tavishagarwal/Desktop/TradeForge/bot/orders.py", line 11, in place_market_order
+    response = client.place_order(symbol=symbol, side=side, type="MARKET", quantity=quantity)
+  File "/Users/tavishagarwal/Desktop/TradeForge/bot/client.py", line 27, in place_order
+    response = self.client.futures_create_order(**kwargs)
+  File "/Users/tavishagarwal/Desktop/TradeForge/venv/lib/python3.14/site-packages/binance/client.py", line 6504, in futures_create_order
+    return self._request_futures_api('post', 'order', True, data=params)
+           ~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/tavishagarwal/Desktop/TradeForge/venv/lib/python3.14/site-packages/binance/client.py", line 383, in _request_futures_api
+    return self._request(method, uri, signed, True, **kwargs)
+           ~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/Users/tavishagarwal/Desktop/TradeForge/venv/lib/python3.14/site-packages/binance/client.py", line 359, in _request
+    return self._handle_response(self.response)
+           ~~~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^
+  File "/Users/tavishagarwal/Desktop/TradeForge/venv/lib/python3.14/site-packages/binance/client.py", line 368, in _handle_response
+    raise BinanceAPIException(response, response.status_code, response.text)
+binance.exceptions.BinanceAPIException: APIError(code=-2015): Invalid API-key, IP, or permissions for action
+2026-04-21 21:21:12 | ERROR    | cli | Order failed from CLI: APIError(code=-2015): Invalid API-key, IP, or permissions for action
